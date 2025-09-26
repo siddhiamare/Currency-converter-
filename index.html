@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Live Currency Converter</h2>
+    <p class="tagline">Quick & Easy Currency Converter</p>
+
+    <input type="number" id="amount" placeholder="Enter amount" />
+
+    <div class="currency-options">
+      <label><input type="radio" name="currency" value="SGD"> Singapore Dollar (SGD)</label>
+      <label><input type="radio" name="currency" value="MYR"> Malaysian Ringgit (MYR)</label>
+      <label><input type="radio" name="currency" value="THB"> Thailand Baht (THB)</label>
+    </div>
+
+    <button onclick="convertCurrency()">Convert to INR</button>
+    <p id="result"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
